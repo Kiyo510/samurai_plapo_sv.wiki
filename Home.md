@@ -1,1 +1,1 @@
-- 要件定義(MVP)
+- [要件定義](https://github.com/Kiyo510/samurai_plapo/wiki/%E8%A6%81%E4%BB%B6%E5%AE%9A%E7%BE%A9(MVP))
