@@ -14,7 +14,7 @@
 - 好きな時間でタイマーをセットできる
 
 ## DB設計
-```Mermaid
+```mermaid
 erDiagram
     Users ||--o{ UserRooms : "n"
     Rooms ||--o{ UserRooms : "n"
