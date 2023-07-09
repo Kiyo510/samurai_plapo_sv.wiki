@@ -1,0 +1,45 @@
+## 部屋をつくる
+- ルーム名を入れて部屋を作成
+- url生成
+- URLをコピー
+## ゲストユーザー機能
+## 投票機能
+## 投票結果開示機能
+## タイマー
+
+## DB設計
+```Mermaid
+erDiagram
+    Users ||--o{ UserRooms : "n"
+    Rooms ||--o{ UserRooms : "n"
+    Users ||--o{ Votes : "n"
+    Rooms ||--o{ Votes : "n"
+    Users {
+        int id
+        string name
+        datetime created_at
+        datetime updated_at
+    }
+    Rooms {
+        int id
+        string name
+        string secret_key
+        datetime created_at
+        datetime updated_at
+    }
+    UserRooms {
+        int id
+        int user_id
+        int room_id
+        datetime created_at
+        datetime updated_at
+    }
+    Votes {
+        int id
+        int user_id
+        int room_id
+        int estimated_point
+        datetime created_at
+        datetime updated_at
+    }
+```# 
